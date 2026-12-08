@@ -5,3 +5,5 @@
 // npx cucumber-js --tags "@Validation" --exit  
 
 //npx cucumber-js --tags "@Regression" --retry 1 --format progress --format html:cucumber-report.html --exit
+
+//npx playwright test --config=playwright.service.config.js --workers=2
