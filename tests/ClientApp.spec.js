@@ -48,11 +48,13 @@ test.skip('@Webst Client App login', async ({page})=>
                 const text = await dropdown.locator("button").nth(i).textContent();
                 if(text===" India")
                 {
-                    await dropdown.locator("button").nth(i).click();
+                    await dropdown.locator('button').nth(i).click();
                     break;
                 }
 
             }
+
+            //calendar test changes in kuldip_fixes branch
 
             expect(page.locator(".user__name [type='text']").first()).toHaveText(email);
             await page.locator(".action__submit").click();
